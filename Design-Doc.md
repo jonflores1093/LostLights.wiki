@@ -26,3 +26,103 @@ All text must be large, clear and concise with font sizes that can be read on a 
 </html>
 
 ## Gameplay Document
+Lost Lights
+
+Version #2
+
+
+Table of Contents
+[Overview](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.i3y8wpyae121)
+[Game Specifications](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.liof5i7xx57f)
+[Narrative](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.rjcvlqe3gta6) 
+[Gameplay](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.u4uod9ap0z16)
+[Star Falls?](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.hetgcq7zrmve)
+[Lunar Landing](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.nvbj0rlobefm)
+[Solar Salute](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.7e82ionbp5dr)
+[HUD](https://docs.google.com/document/d/11P97XALifi0ScwqlUzbjQV27MFbYVHkPpesryaU5dLE/edit#heading=h.v8qr33l8jovk)
+
+Game Specifications
+
+Amount of Starites: 8 Starites
+Lunar Eclipse:
+Third Quarter: Also known as Half Moon. Around midnight for rise. Around midday for setting.
+Waning Gibbous: Evening for rise. Morning for setting.
+Full Moon: Around sunset for rise. Around sunrise for setting.
+Waxing Gibbous: Afternoon for rise. Early morning for setting.
+First Quarter: Also known as Half Moon. Around midday for rise. Around midnight for setting.
+Waxing Crescent: Morning for rise. Afternoon for setting.
+New Moon: Around Sunrise for rise. Around sunset for setting.
+Waning Crescent: Early morning for rise. Afternoon for setting. 
+Solar Eclipse:
+Total Solar Eclipse:
+Partial Eclipse: Known as 1st contact.
+Total Eclipse: Known as 2nd contact.
+Totality and Maximum Eclipse:
+Total Eclipse Ends: Known as 3rd contact.
+Partial Eclipse Ends: Known as 4th contact.
+Partial Solar Eclipse:
+Partial Solar Eclipse begins: starts moving over the sun.
+Maximum Eclipse: reaches the max peak (not fully covering moon).
+Partial Solar Eclipse ends: stops covering the sun.
+
+
+Overview
+Goal
+To educate children between the ages of 11-14 about Lunar Eclipse and Solar Eclipse through a puzzle adventure game. 
+Summary
+The player is guided by Starites who teach the player what eclipses are and has the player match the correct eclipse in order for the Starites to return home (the moon).
+The player must click and drag/touch the Moon/Earth to the correct positions in order for the eclipse to line up to the Starite’s specifications. 
+
+
+
+Narrative
+
+Intro
+Starites are star-like creatures that live on the moons of planets in the Milky Way. Their jobs are to illuminate the moon for the natives to see and go about their day. 
+One day, while the Starites of Earth’s Moon were waiting to light up the Moon, a meteor flew into the moon making a big crater. The impact of the meteor was so strong that it knocked off all the Starites on the Moon causing them to fly into Earth.
+When all Starites wake up from the landing, they all realize that they are miles away from the Moon. In a panic, everyone starts to wander around trying to figure out how they will get back in time for them to light up the moon.
+As every Starite is scrambling to find a way off Earth, one Starite sees a flying object with a telescope sticking out. Quickly realizing that this is what humans use to see space, the Starite flies up to the object only to find out that this object is a flying station created to watch the moon and other planets in space(observatory).
+The Starite goes back to the others and tells them about the discovery in which all the Starites rush to the station.
+Once on the station, all the Starites look around to see if there is a way to get back home, with one Starite wondering why they just can’t fly up there, some of the Starites attempt to fly out of Earth but quickly realize that the atmosphere blocks them from going any further. 
+As the search continues, one Starite finds a journal about Starites. Upon reading this journal, they find out that if a Starite would lose their way home, they would need to find the exact eclipse of the planet they are on in order to light the way back home.
+With the information in the journal, the Starite start to gather up and figure out which eclipse will send them home. 
+Middle
+A group of Starites came up and explained that after doing some research based on the journal, they found out that they can return home if the Earth and Moon are lined up in a certain order.
+With this knowledge, the rest of the Starites gather around to work on getting everyone home by checking the observatory and seeing how this is possible.
+Upon further research, some Starites found that the station can control the rotation, movement and position of both the Earth and the Moon. With this knowledge, the Starites group gets to work on sending the first group of Starites back home.
+When those Starites have successfully gone home, the next group line up and tell the others that a specific Lunar Eclipse needs to happen.
+The rest gather around to get some information on the various Lunar Eclipse and get ready to send that group back home.
+Once all the Starites find the information they needed, they all get ready to go home with one final Starite staying back at the last minute to ensure everyone gets home safe.  
+Ending
+With all the Starites finally off Earth, the time comes for the Starites to illuminate the moon for the natives to finally be able to see and go about their day.
+The Starites all dance in joy knowing that they all came back home safe and that they were able to get home on time to help the natives.
+Gameplay
+
+Star Falls?
+
+This is one stage only.
+One main Starite will help the player with understanding how the player can move the moon and earth to certain positions to meet the specifications of the other Starites in order for them to return home.
+In the introduction, a Starite will show the player that clicking and dragging/touch will be the mechanic to move both the moon and earth. The Starite will also show the rest of the HUD to the player and let them know what they are looking at.
+This part will have 8 Starites that will test the player on moving both the moon and earth a certain amount so that they get the hang of moving the planets for the rest of the parts. Each Starite in this section will just have the player either move the moon to a specific position based on the time of night or the earth’s position based on the location.
+Once the player completes the requirements, the next mode will be available to choose in the main menu.
+
+Lunar Landing
+
+This is 4 stages.
+In this section, the HUD will now show the time of day for the player to know what time it is when they are trying to align the moon for a lunar eclipse.
+The player will be given an image of the Lunar eclipse that the current Starite will need to go home.
+As the stages progress, it will get harder and the player will be given the text of the Lunar eclipse instead of the image.
+Once the player completes the requirement, the next mode will be available to choose in the main menu.
+Solar Salute
+
+This is 4 stages.
+In this section, the HUD will now show the location on Earth allows humans to witness specific solar eclipses.
+The player will be given an image of the Solar eclipse that the current Starite will need to go home.
+As the stages progress, it will get harder and the player will be given the text of the Lunar eclipse instead of the image.
+HUD
+Screen is divided into two sections, the top portion shows the moon and most of the hud, the bottom portion shows the earth.
+Underneath is the amount of Starites the player has sent back home out of the potential amount of Starites available.
+The top left side shows information for the player on time of day, location or time (based on which mode the player is on).
+Underneath the information section, the current Starite will be there with a bubble of information on what is needed to get them home.
+The middle shows the moon that can be dragged to get the correct position.
+On the right side underneath the timer shows what the moon will look like when the moon is dragged in different positions.
